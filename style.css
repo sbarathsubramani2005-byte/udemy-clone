@@ -66,7 +66,7 @@ body{
 .mylearning__popup{
     position: absolute;
     background-color: white;
-    border: solid black 1px;
+    border: solid #000000 1px;
     width: 100px;
     top: 150%;
     padding: 20px;
